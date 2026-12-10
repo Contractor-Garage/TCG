@@ -238,12 +238,14 @@ export default function BrandWithUs() {
                     <p className="font-display font-bold uppercase tracking-widest text-[#CC6633] text-xs mb-2">
                       License
                     </p>
-                    <h3 className="font-display font-black uppercase text-2xl lg:text-3xl text-[#1A1A1A] mb-1">
+                    {/* Between 1024 and 1279px some card titles wrap to two lines; the Brand Subscription and
+                        Turn-Key titles keep two lines' height there so the three cards' dividers line up. */}
+                    <h3 className="font-display font-black uppercase text-2xl lg:text-3xl lg:min-h-[4.5rem] xl:min-h-0 text-[#1A1A1A] mb-1">
                       Brand Subscription
                     </h3>
                     <div className="flex items-end gap-2 mt-4">
-                      <span className="font-display font-black text-4xl text-[#1A1A1A]">$10K–$30K</span>
-                      <span className="text-[#1A1A1A]/50 text-sm mb-1 font-body">per project · one-time</span>
+                      <span className="font-display font-black text-4xl text-[#1A1A1A]">$10K</span>
+                      <span className="text-[#1A1A1A]/50 text-sm mb-1 font-body">per project · one-time lifetime membership</span>
                     </div>
                   </div>
 
@@ -261,7 +263,7 @@ export default function BrandWithUs() {
                   </ul>
 
                   <div className="mt-6 p-4 bg-[#F7F6F4] border border-[#1A1A1A]/8 text-xs text-[#1A1A1A]/55 leading-relaxed">
-                    Priced by project size. This is a simple brand subscription, not a franchise with royalties.
+                    This is a simple brand subscription, not a franchise with royalties.
                   </div>
 
                   <div className="mt-6">
@@ -337,7 +339,7 @@ export default function BrandWithUs() {
                     <p className="font-display font-bold uppercase tracking-widest text-[#CC6633] text-xs mb-2">
                       No Construction Experience Needed
                     </p>
-                    <h3 className="font-display font-black uppercase text-2xl lg:text-3xl text-[#1A1A1A] mb-1">
+                    <h3 className="font-display font-black uppercase text-2xl lg:text-3xl lg:min-h-[4.5rem] xl:min-h-0 text-[#1A1A1A] mb-1">
                       Turn-Key Development
                     </h3>
                     {/* Same height as the other cards' price lines so the dividers line up */}
